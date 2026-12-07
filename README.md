@@ -3,8 +3,12 @@
 I have attempted solutions for the above exercise in my own way. Hope this can help others.
 
 ## Languages && Prerequisites
-Python (check: python3 --version)
-Git (check: git --version)
+Python
+# check: 
+```bash
+python3 --version
+git --version
+```
 
 ## Installation & Usage
 
