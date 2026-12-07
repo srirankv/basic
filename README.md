@@ -1,6 +1,8 @@
-# Python Basic Exercise for Beginners: 40 Coding Problems with Solutions
+# PYnative: Python Basic Exercise for Beginners: 40 Coding Problems with Solutions
 
 I have attempted solutions for the above exercise in my own way. Hope this can help others.
+
+Please Refer the Link for the Questions [Python Basic Exercise for Beginners: 40 Coding Problems with Solutions](https://pynative.com/python-basic-exercise-for-beginners/)
 
 ## Languages && Prerequisites
 Python
